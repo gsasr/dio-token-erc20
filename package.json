@@ -1,0 +1,14 @@
+{
+  "name": "dio-token-erc20",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node scripts/verify-local.cjs"
+  },
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "ethers": "6.15.0",
+    "ganache": "7.9.2",
+    "solc": "0.8.30"
+  }
+}
